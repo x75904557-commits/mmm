@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المشاريع | 1o2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="logo" id="logo">1<span>o</span>2</div>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="about.html">عنّي</a></li>
+      <li><a href="skills.html">الخبرات</a></li>
+      <li><a href="projects.html" class="active">المشاريع</a></li>
+      <li><a href="contact.html">التواصل</a></li>
+    </ul>
+    <a href="https://wa.me/201202968624" class="btn" target="_blank">تواصل واتساب</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h1 class="section-title">معرض المشاريع</h1>
+  <p class="section-desc">نماذج من عمللي في Frontend, Backend, Cyber Security</p>
+  
+  <div class="filter-tabs">
+    <button class="filter-btn active" data-filter="all">الكل</button>
+    <button class="filter-btn" data-filter="frontend">Frontend</button>
+    <button class="filter-btn" data-filter="backend">Backend</button>
+    <button class="filter-btn" data-filter="security">Security</button>
+  </div>
+</section>
+
+<section class="projects-section">
+  <div class="projects-grid" id="projectsGrid">
+    <!-- المشاريع هتتحمل من app.js -->
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 1o2. جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html> 
